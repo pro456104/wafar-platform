@@ -30,6 +30,6 @@
     "@types/pg": "catalog:",
     "@wafar/config": "workspace:*",
     "drizzle-kit": "catalog:",
-    "tsx": "^4.20.6"
+    "tsx": "^4.23.16"
   }
 }
